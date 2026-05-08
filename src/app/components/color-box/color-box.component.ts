@@ -1,0 +1,13 @@
+import { Component, Input } from '@angular/core';
+
+@Component({
+  selector: 'app-color-box',
+  templateUrl: './color-box.component.html',
+  styleUrls: ['./color-box.component.scss']
+})
+
+export class ColorBoxComponent {
+
+  @Input() color = 'white';
+
+}

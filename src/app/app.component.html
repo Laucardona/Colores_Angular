@@ -1,0 +1,31 @@
+<div class="container">
+
+  <app-color-box
+    [color]="colorCaja">
+  </app-color-box>
+
+  <div class="buttons">
+
+    <app-color-button
+      text="Rojo"
+      (colorClick)="cambiarColor('red')">
+    </app-color-button>
+
+    <app-color-button
+      text="Azul"
+      (colorClick)="cambiarColor('blue')">
+    </app-color-button>
+
+    <app-color-button
+      text="Verde"
+      (colorClick)="cambiarColor('green')">
+    </app-color-button>
+
+    <app-color-button
+      text="Amarillo"
+      (colorClick)="cambiarColor('yellow')">
+    </app-color-button>
+
+  </div>
+
+</div>

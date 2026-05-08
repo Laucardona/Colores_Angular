@@ -1,0 +1,24 @@
+
+button {
+
+  width: 120px;
+  height: 60px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: #2f2f2f;
+
+  color: white;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #444;
+}

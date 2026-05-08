@@ -1,0 +1,26 @@
+.container{
+
+  width: 100%;
+  height: 100vh;
+
+  background: linear-gradient(135deg, #714571, #855a87);
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 35px;
+}
+
+.buttons{
+
+  display: flex;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+}
